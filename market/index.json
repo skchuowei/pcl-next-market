@@ -2,7 +2,7 @@
   "version": 1,
   "name": "pcl-next 官方扩展索引",
   "group": "官方",
-  "generatedAt": "2026-12-19T12:18:55Z",
+  "generatedAt": "2026-12-19T13:18:20Z",
   "tags": [],
   "plugins": [
     {
@@ -20,7 +20,7 @@
       "packageUrl": "https://github.com/skchuowei/pclnext-ext-nextlink/releases/download/v1.0.0/official.nextlink-1.0.0.pclnx",
       "sha256": "80e5b19607e425f2963954ec8a49a5d73ccce5a09c85487aee8203f6d99c533d",
       "updatedAt": "2026-12-19T12:17:46Z",
-      "downloads": 0,
+      "downloads": 2,
       "tags": [
         "联机",
         "EasyTier",
