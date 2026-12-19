@@ -2,9 +2,33 @@
   "version": 1,
   "name": "pcl-next 官方扩展索引",
   "group": "官方",
-  "generatedAt": "2026-11-22T09:56:27Z",
+  "generatedAt": "2026-12-19T12:18:55Z",
   "tags": [],
   "plugins": [
+    {
+      "id": "official.nextlink",
+      "name": "NextLink 官方联机扩展",
+      "description": "官方独立联机应用 NextLink（基于 EasyTier）：加入 / 创建 Next 大厅，选择联机方式并查看功能完成度。",
+      "author": {
+        "displayName": "skchuowei",
+        "githubLogin": "skchuowei"
+      },
+      "repository": "https://github.com/skchuowei/pclnext-ext-nextlink",
+      "manifestUrl": "https://raw.githubusercontent.com/skchuowei/pclnext-ext-nextlink/refs/heads/main/plugin.json",
+      "level": "L0",
+      "version": "1.0.0",
+      "packageUrl": "https://github.com/skchuowei/pclnext-ext-nextlink/releases/download/v1.0.0/official.nextlink-1.0.0.pclnx",
+      "sha256": "80e5b19607e425f2963954ec8a49a5d73ccce5a09c85487aee8203f6d99c533d",
+      "updatedAt": "2026-12-19T12:17:46Z",
+      "downloads": 0,
+      "tags": [
+        "联机",
+        "EasyTier",
+        "Next 大厅",
+        "官方"
+      ],
+      "group": "社区"
+    },
     {
       "id": "pclnext.demo.tool",
       "name": "示例扩展（外部工具）",
